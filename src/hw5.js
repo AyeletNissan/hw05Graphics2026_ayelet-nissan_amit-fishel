@@ -339,7 +339,6 @@ function createBallReturn() {
     ball.receiveShadow = true;
     scene.add(ball);
   }
-0xc8a2c8
   createReturnedBall(-3.0, 6.9, 0xc8a2c8); // light purple
   createReturnedBall(-3.0, 5.3, 0x90ee90); // light green
   createReturnedBall(-3.0, 3.7, 0x87ceeb); // lilac blue
